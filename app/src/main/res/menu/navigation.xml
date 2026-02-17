@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:title="Home"
+        android:id="@+id/home"
+        android:orderInCategory="1"
+        app:icon="@drawable/home_button" />
+    <item android:title="Videos"
+        android:id="@+id/videos"
+        android:orderInCategory="2"
+        app:icon="@drawable/video_button"/>
+    <item android:title="Marketplace"
+        android:id="@+id/marketplace"
+        android:orderInCategory="3"
+        app:icon="@drawable/market_button"/>
+    <item android:title="Gaming"
+        android:id="@+id/gaming"
+        android:orderInCategory="4"
+        app:icon="@drawable/gaming_button" />
+    <item android:title="Profile Menu"
+        android:id="@+id/profile"
+        android:orderInCategory="5"
+        app:icon="@drawable/menu_bar" />
+</menu>
